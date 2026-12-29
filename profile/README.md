@@ -79,8 +79,8 @@ Tables, forms, charts, the Persian calendar, light and dark themes. MIT licensed
 <sub><a href="https://nyxon.tech/en/people/aydin-kazemi">Personal page</a></sub>
 </td>
 <td align="center" valign="top" width="20%">
-<a href="https://github.com/mobinranjbarzadehcom-glitch"><img src="https://raw.githubusercontent.com/nyxon-tech/.github/main/profile/assets/mobinranjbarzadehcom-glitch.png" width="112" alt="Mobin Ranjbarzadeh"></a><br>
-<b><a href="https://github.com/mobinranjbarzadehcom-glitch">Mobin Ranjbarzadeh</a></b><br>
+<a href="https://nyxon.tech/en/people/mobin-ranjbarzadeh"><img src="https://raw.githubusercontent.com/nyxon-tech/.github/main/profile/assets/mobinranjbarzadehcom-glitch.png" width="112" alt="Mobin Ranjbarzadeh"></a><br>
+<b><a href="https://nyxon.tech/en/people/mobin-ranjbarzadeh">Mobin Ranjbarzadeh</a></b><br>
 <sub>International business development &amp; partnerships</sub><br>
 <sub><a href="https://nyxon.tech/en/people/mobin-ranjbarzadeh">Personal page</a></sub>
 </td>
